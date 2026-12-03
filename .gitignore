@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# React Native / Expo
+.expo/
+.expo-shared/
+expo-env.d.ts
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Production
+build/
+dist/
+
+# Turborepo
+.turbo/
+
+# Environment variables
+.env*
+!.env.example
+
+# Misc
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo
+
+# Vercel
+.vercel/
