@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-space-mono: "Courier New", monospace;
+  --font-dm-sans: Arial, sans-serif;
 }
 
 @theme inline {
